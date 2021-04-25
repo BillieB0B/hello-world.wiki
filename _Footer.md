@@ -1,3 +1,3 @@
 :EMOJICODE:
 ***
-:shipit:
+:shipit: `git status`
